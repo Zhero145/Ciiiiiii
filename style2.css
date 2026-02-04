@@ -1,0 +1,341 @@
+body{
+        background: rgb(140, 183, 207);
+
+}
+
+
+
+.p1{
+margin: 5px;
+border-radius: 10px;
+transition: transform 0.3s;
+
+
+}
+.p2{
+margin: 5px;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+.p3{
+    margin: 5px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.p4{
+    margin: 5px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.p5{
+    margin: 5px;
+    border-radius: 10px;
+    transition: transform 0.3s;}
+    .p6{
+    margin: 0px;
+    border-radius: 10px;
+    transition: transform 0.3s;}
+.p7{
+    margin: 5px;
+    border-radius: 10px;
+    transition: transform 0.3s;}
+    .p8{
+    margin: 5px;
+    border-radius: 10px;
+    transition: transform 0.3s;}
+    .p9{
+    margin: 5px;
+    border-radius: 10px;
+    transition: transform 0.3s;}
+    .p10{
+    margin: 5px;
+    border-radius: 10px;
+    transition: transform 0.3s;}
+    .p11{
+margin: 5px;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+.p12{
+margin: 5px;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+.p13{
+margin: 5px;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+.p14{
+margin: 5px;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+.p15{
+margin: 5px;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+.p1:hover{
+transform: scale(1.04);
+    
+
+
+}
+.p2:hover{
+transform: scale(1.04);
+        
+}
+.p3:hover{
+transform: scale(1.04);
+    
+}
+.p4:hover{
+transform: scale(1.04);
+    
+            
+}
+.p5:hover{
+ transform: scale(1.04);
+     
+}
+.p6:hover{
+ transform: scale(1.04);
+    }
+
+ .p7:hover{
+ transform: scale(1.04);
+    }
+
+ .p8:hover{
+ transform: scale(1.04);
+    }
+
+ .p9:hover{
+ transform: scale(1.04);
+    }
+
+ .p10:hover{
+ transform: scale(1.04);
+    }
+
+  .p11:hover{
+ transform: scale(1.04);
+    }
+
+  .p12:hover{
+ transform: scale(1.04);
+    }
+
+  .p13:hover{
+ transform: scale(1.04);
+    }
+
+  .p14:hover{
+ transform: scale(1.04);
+    }
+
+  .p15:hover{
+ transform: scale(1.04);
+    
+
+}
+
+#p11{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+
+}
+#p12{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p13{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p14{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p15{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p16{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p17{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p18{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p19{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p100{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p110{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p120{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p130{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p140{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+#p150{
+    background-color: rgb(5, 52, 96);
+    display: inline-block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    padding-top: 0;
+
+}
+
+#p11:hover{
+    background-color: rgb(5, 34, 61);
+    filter: brightness(85%);
+}
+#p12:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p13:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p14:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p15:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p16:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p17:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p18:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p19:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p100:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p110:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p120:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p130:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p140:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+}
+#p150:hover{
+        background-color: rgb(5, 34, 61);
+            filter: brightness(85%);
+
+}

@@ -1,0 +1,193 @@
+*{
+margin: 0px;
+font-family: 'K24KurdishBold-Bold';
+padding: 0px;
+box-sizing: border-box;
+
+
+}
+
+body{
+    justify-content: center;
+align-items: center;
+    background-color: rgb(133, 146, 158);
+}
+@font-face {
+    font-family: 'K24KurdishBold-Bold';
+    src: url(K24KurdishBold-Bold.ttf);
+}
+
+
+
+a{
+    text-decoration: none;
+}
+
+.login{
+    padding: 12px;
+    background-color: rgb(86, 101, 115);
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    display: inline-block;
+
+
+}
+.login:hover{
+    background: rgb(28, 87, 143);
+}
+.register{
+    padding: 12px;
+    background-color: rgb(86, 101, 115);
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    margin: 10px;
+    display: inline-block;
+
+}
+.register:hover{
+    background: rgb(28, 87, 143);
+}
+.popcorn{
+height: 60px;
+
+}
+
+.menu__bar{
+    background-color: rgb(60, 90, 118) ;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    margin-bottom: 20px;
+
+
+}
+
+.menu__bar ul{
+    list-style: none;
+    display: flex;
+
+}
+.menu__bar ul li{
+    padding: 10px 30px;
+    position: relative;
+}
+.menu__bar ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+
+    transition: all 0.2s;
+}
+.menu__bar ul li a:hover{
+    color: rgb(8, 30, 65);
+
+}
+.dropdown__menu{
+    display: none;
+
+
+}
+.menu__bar ul li:hover .dropdown__menu{
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background-color: rgb(60, 90, 118);
+
+
+}
+.menu__bar ul li:hover .dropdown__menu ul{
+    display: block;
+    margin: 10px;
+
+}
+.menu__bar ul li:hover .dropdown__menu ul li{
+padding: 10px;
+
+}
+
+.rasmakan{
+text-align: center;
+
+}
+
+.footer{
+text-align: center;
+margin: 20px;
+}
+.nardn{
+    text-align:center;
+    margin-top: 200px;
+
+
+
+}
+.formylogin{
+    font-size: 20px;
+background: rgb(101, 142, 180);
+margin-left: 500px;
+margin-right: 500px;
+border-radius: 25px;
+border-style: double;
+
+
+}
+.inputakanilo{
+    font-size: 20px;
+    margin: 10px;
+}
+#submit{
+    background: rgb(60, 90, 118);
+    color: rgb(255, 255, 255);
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: transform 0.3s;
+
+}
+#submit:hover{
+    
+
+    transform: scale(1.04);
+}
+#loin{
+margin: 0;
+background: rgb(169, 197, 220);  
+    transition: transform 0.3s;
+}
+#poin{
+ margin: 0;
+background: rgb(169, 197, 220); 
+    transition: transform 0.3s; 
+}
+#loin:hover{
+
+
+    transform: scale(1.04);
+}
+#poin:hover{
+
+
+    transform: scale(1.04);
+}
+.formyregister{
+    font-size: 20px;
+background: rgb(101, 142, 180);
+margin-left: 500px;
+margin-right: 500px;
+border-radius: 25px;
+border-style: double;
+
+
+}
+.nardn2{
+    text-align:center;
+    margin-top: 150px;
+
+
+
+}
+
